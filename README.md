@@ -4,32 +4,25 @@
 
 This project focuses on analyzing the **Yuva Nidhi Beneficiary dataset** using Power BI to understand trends in employment interest, training preferences, and demographic distribution.
 
-The goal of this project was to clean the raw survey data, prepare it for analysis, and build an interactive dashboard that highlights meaningful insights about beneficiaries across different districts, genders, and caste categories.
+The main goal of this project was to clean the raw survey data, prepare it for analysis, and build an interactive dashboard that highlights meaningful insights about beneficiaries across different districts, genders, and caste categories.
+
+The dashboard allows users to explore patterns in employment interest, skill training preferences, and demographic distribution across Karnataka.
 
 ---
 
 ## Data Cleaning Process
 
-Before creating the dashboard, the dataset required several cleaning steps to ensure consistency and accuracy.
+Before building the dashboard, the dataset required several cleaning steps to ensure accurate analysis.
 
-Some of the major cleaning tasks I performed:
+Some of the key cleaning tasks performed:
 
-• **Handled inconsistent course names**  
-Some entries had full names like *Bachelor of Arts* while others had abbreviations like *BA*. I standardized them so they could be analyzed properly.
+- Standardized **course names** (e.g., converting full forms like *Bachelor of Arts* and abbreviations like *BA* into consistent values).
+- Removed extra text such as **"(CBCS)"** from course names.
+- Fixed **case inconsistencies** where some entries were in uppercase and others in lowercase.
+- Removed irrelevant or unexpected text entries to maintain consistent categories.
+- Checked for **missing values** and cleaned the dataset to prevent errors in visualizations.
 
-• **Removed unwanted text such as brackets**  
-Some course names contained extra text like *(CBCS)* which was removed to maintain clean categories.
-
-• **Handled case sensitivity issues**  
-Many entries were written in different formats (uppercase, lowercase, mixed case). These were standardized to avoid duplicate categories.
-
-• **Removed or filtered irrelevant values**  
-Some fields contained unexpected or non-English entries that were cleaned or excluded to keep the analysis accurate.
-
-• **Checked for null or missing values**  
-Missing values were handled to ensure that visualizations would not break or produce misleading results.
-
-These steps helped create a **structured and reliable dataset for visualization**.
+These steps helped transform the raw data into a **clean and structured dataset suitable for analysis**.
 
 ---
 
@@ -44,22 +37,24 @@ These steps helped create a **structured and reliable dataset for visualization*
 
 ## Dashboard Structure
 
-The dashboard was designed across **three pages** to make the analysis easy to explore.
+The Power BI dashboard is organized into **three main pages**:
 
-### 1. Beneficiary Overview
-This page provides a high-level summary including:
+### 1. Overview Dashboard
 
-- Total beneficiaries
-- Answered vs unanswered survey calls
+This page provides a high-level summary of the dataset including:
+
+- Total number of beneficiaries
+- Answered vs unanswered calls
 - Gender distribution
-- District-wise participation
+- District-wise beneficiary distribution
 - Caste category distribution
 - Top courses among beneficiaries
 
 ---
 
-### 2. Career & Training Preferences
-This section focuses on understanding career interests of beneficiaries:
+### 2. Career & Training Insights
+
+This section focuses on understanding the career preferences of beneficiaries:
 
 - Interest in getting a job
 - Interest in working abroad
@@ -68,29 +63,26 @@ This section focuses on understanding career interests of beneficiaries:
 
 ---
 
-### 3. Demographic Insights
-This page provides deeper analysis by combining demographic and education data:
+### 3. Demographic Analysis
 
-- Gender distribution by district
+This page provides deeper insights by combining demographic and education data:
+
+- Gender distribution across districts
 - Caste distribution across districts
-- Job interest by course
+- Job interest by educational qualification
 - Skill training interest by course
 
 ---
 
 ## Key Insights
 
-Some interesting observations from the analysis:
+Some important observations from the analysis:
 
-• A large proportion of beneficiaries belong to the **OBC category**.
-
-• Male participation in the program is slightly higher than female participation.
-
-• Many beneficiaries prefer **training within their own district**, showing the importance of local skill development centers.
-
-• **IT/ITES is the most preferred skill training sector**, indicating strong interest in technology-related careers.
-
-• Graduates from **Arts and Commerce backgrounds represent a significant portion of the dataset**.
+- A large proportion of beneficiaries belong to the **OBC category**.
+- Male participation is slightly higher than female participation.
+- Many beneficiaries prefer **training within their own district**.
+- **IT/ITES is the most preferred skill training sector**.
+- Graduates from **Arts and Commerce backgrounds represent a large share of the beneficiaries**.
 
 ---
 
@@ -99,28 +91,37 @@ Some interesting observations from the analysis:
 Through this project, I improved my skills in:
 
 - Cleaning and preparing real-world datasets
-- Designing interactive dashboards in Power BI
-- Identifying trends and insights from large datasets
-- Presenting data in a clear and meaningful way
+- Building interactive dashboards in Power BI
+- Designing clear and meaningful visualizations
+- Identifying patterns and insights from data
+- Presenting analytical results in an understandable format
 
 ---
 
 ## Dashboard Preview
 
 ### Overview Dashboard
-![Overview](screenshots/overview.png)
+![Overview](overview.png)
 
 ### Career Insights
-![Career](screenshots/career_insights.png)
+![Career Insights](career_insights.png)
 
 ### Demographic Analysis
-![Demographic](screenshots/demographic_insights.png)
+![Demographic](demographics.png)
 
 ---
 
 ## Project Files
 
 - Power BI Dashboard (.pbix)
-- Dataset
 - Dashboard screenshots
 - README documentation
+
+---
+
+## Data Privacy Notice
+
+The dataset used in this project contains sensitive beneficiary information.  
+For privacy and security reasons, the dataset has **not been uploaded to this repository**.
+
+This repository only includes the dashboard and visualization outputs created from the analysis.
